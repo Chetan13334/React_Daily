@@ -1,0 +1,453 @@
+/* =====================
+   Global Reset
+===================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500;1,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #181C14; /* Deep dark base */
+  color: #ECDFCC; /* Light text */
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+
+
+:root {
+  --bg: #faf7f2;
+  --text: #1c2143;     /* deep indigo */
+  --muted: #5f6689;    /* muted paragraph */
+  --maxw: 1100px;
+}
+
+* { box-sizing: border-box; }
+
+
+
+.wrap {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: clamp(2rem, 3vw, 3rem) clamp(1rem, 3vw, 2rem);
+}
+
+.hero {
+  padding-block: clamp(3rem, 9vw, 8rem);
+}
+
+.eyebrow {
+  font-size: clamp(.85rem, 1.2vw, 1rem);
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-weight: 600;
+  opacity: .7;
+  margin-bottom: .75rem;
+}
+
+.title {
+  font-family: Manrope, Inter, system-ui, sans-serif;
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-size: clamp(2rem, 7.5vw, 4.2rem);
+  margin: 0 0 1rem 0;
+  max-width: 18ch;
+  text-shadow: 0 0 1px rgba(255,255,255,.2);
+}
+
+.subtitle {
+  font-size: clamp(1rem, 1.5vw, 1.125rem);
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 70ch;
+  margin: 0;
+  text-shadow: 0 0 1px rgba(255,255,255,.2);
+    animation: fadeInDown 3s ease;
+    
+}
+
+@media (min-width: 1200px) {
+  .hero { padding-block: 7rem; }
+}
+
+
+
+
+
+
+
+
+
+/* =====================
+   Title Section
+===================== */
+.welcome-title {
+  text-align: center;
+  font-size: 2.8rem;
+  margin: 2rem 1rem 1rem;
+  font-weight: 700;
+  margin-left: 14rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #697565, #ECDFCC);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 2s ease;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================
+   Section Titles
+===================== */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #697565;
+  font-weight: 600;
+  animation: fadeInDown 5s ease;
+}
+
+/* =====================
+   Projects Section
+===================== */
+.projects-section {
+  padding: 3rem 1.5rem;
+  margin-left: 12.5rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  animation: fadeInDown 5s ease;
+
+}
+
+/* Card */
+.project-card {
+  background-color: #3C3D37;
+  border-radius: 25px;
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(236, 223, 204, 0.2);
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0px 15px 35px rgba(236, 223, 204, 0.3);
+}
+
+.project-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.project-info {
+  padding: 1.2rem;
+  text-align: center;
+}
+
+.project-info h3 {
+  font-size: 1.4rem;
+  color: #697565;
+  margin-bottom: 0.6rem;
+}
+
+.project-info p {
+  font-size: 0.95rem;
+  color: #ECDFCC;
+  margin-bottom: 1rem;
+}
+
+.project-info a {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  background: linear-gradient(135deg, #697565, #ECDFCC);
+  color: #181C14;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.project-info a:hover {
+  background: linear-gradient(135deg, #ECDFCC, #697565);
+  transform: scale(1.08);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.6);
+  color: #181C14;
+}
+
+/* =====================
+   Events Section
+===================== */
+.events-section {
+  background-color: #3C3D37;
+  padding: 3rem 1.5rem;
+  margin: 3rem auto;
+  margin-left: 25rem;
+  border-radius: 20px;
+  max-width: 850px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  animation: fadeInUp 1s ease;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.events-section h2 {
+  font-size: 2rem;
+  color: #697565;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.events-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(135deg, #697565, #ECDFCC);
+  margin: 0.8rem auto 0;
+  border-radius: 5px;
+}
+
+.events-section ul {
+  list-style: none;
+}
+
+.events-section li {
+  font-size: 1.15rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #181C14, #3C3D37);
+  color: #ECDFCC;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.events-section li:hover {
+  background: linear-gradient(135deg, #697565, #ECDFCC);
+  transform: scale(1.05);
+  color: #181C14;
+}
+
+/* =====================
+   Footer
+===================== */
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: #ECDFCC;
+  margin-top: 3rem;
+  font-size: 0.95rem;
+  margin-left: 15rem;
+}
+
+.footer p {
+  margin: 0.4rem 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* =====================
+   Responsive Design
+===================== */
+@media (max-width: 768px) {
+  .welcome-title {
+    font-size: 2rem;
+    margin: 1.5rem 1rem;
+    margin-left: 0;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .projects-section {
+    margin-left: 0;
+  }
+
+  .events-section {
+    padding: 2rem 1rem;
+    margin: 2rem 1rem;
+  }
+
+  .events-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .events-section li {
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-title {
+    font-size: 1.6rem;
+    letter-spacing: 1px;
+    margin-left: 0;
+  }
+
+  .section-title {
+    font-size: 1.3rem;
+  }
+
+  .project-info h3 {
+    font-size: 1.2rem;
+  }
+
+  .project-info p {
+    font-size: 0.85rem;
+  }
+
+  .project-info a {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.85rem;
+  }
+
+  .events-section h2 {
+    font-size: 1.4rem;
+  }
+
+  .events-section li {
+    font-size: 0.9rem;
+  }
+
+  .footer {
+    font-size: 0.85rem;
+    padding: 1.5rem 1rem;
+    margin-left: 30rem;
+  }
+}
+
+
+
+
+
+
+
+
+
+/* Navbar Custom Theme */
+.navbar {
+  background-color: #2B2B2B !important; /* Dark base */
+  padding: 1rem 2rem;
+  margin-right: -10rem;
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #FFFFFF !important;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #B3B3B3 !important;
+}
+
+.navbar-nav .nav-link {
+  color: #D4D4D4 !important;
+  font-weight: 500;
+  margin: 0 0.5rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #FFFFFF !important;
+  transform: translateY(-2px);
+}
+
+.navbar-nav .nav-link.active {
+  color: #FFFFFF !important;
+  font-weight: 600;
+  border-bottom: 2px solid #FFFFFF;
+}
+
+.navbar-nav .nav-link.disabled {
+  color: #B3B3B3 !important;
+  opacity: 0.6;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  background-color: #2B2B2B;
+  border-radius: 10px;
+  border: 1px solid #3A3A3A;
+}
+
+.dropdown-item {
+  color: #D4D4D4;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #3A3A3A;
+  color: #FFFFFF;
+}
+
+.dropdown-divider {
+  border-color: #B3B3B3;
+}
+
+/* Search Box */
+.form-control {
+  background-color: #FFFFFF;
+  border: 1px solid #B3B3B3;
+  color: #2B2B2B;
+}
+
+.form-control:focus {
+  border-color: #2B2B2B;
+  box-shadow: 0 0 5px rgba(43, 43, 43, 0.5);
+}
+
+.btn-outline-success {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+  background-color: #FFFFFF;
+  color: #2B2B2B;
+}
+
